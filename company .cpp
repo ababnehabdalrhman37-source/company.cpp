@@ -72,7 +72,7 @@ public:
 
     virtual ~RealCompany()
     {
-        cout << "companyname" << endl; // ملاحظة: بناءً على السطر 71 بالصورة
+        cout << "companyname" << endl; 
     }
 };
 
@@ -116,11 +116,10 @@ void showCompanyInfo(Company *c) {
 int main()
 {
     //1. Dynamic object for RealCompany
-    Company* realC = new RealCompany("Adam Ali", "JUST", "Irbid", 450); // القيمة الأخيرة تقديرية لعدم وضوح السطر كاملاً بالصورة
+    Company* realC = new RealCompany("Adam Ali", "JUST", "Irbid", 450);
 
     //2. Dynamic object for OnLineCompany
-    Company* onlineC = new OnLineCompany("Salma Omar", "DressModa", "www.dressmoda.com"); // القيمة الأخيرة تقديرية لعدم وضوح السطر كاملاً بالصورة
-
+    Company* onlineC = new OnLineCompany("Salma Omar", "DressModa", "www.dressmoda.com"); 
     cout << "**********Real Company Information**********\n";
 
     // 3. Print real company info
